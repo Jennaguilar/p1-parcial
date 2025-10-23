@@ -1,4 +1,4 @@
-public class Revista extends Publicacion {
+public class Revista extends Publicacion implements Prestamo {
     private int numeroEdicion;
 
 
@@ -26,4 +26,8 @@ public class Revista extends Publicacion {
         return "Revista: "+getTitulo()+ "- Edición N°: "+ getNumeroEdicion()+ "- Año: "+ getAnioPublicacion();
     }
 
+     @Override
+    public String tipoPrestamo(){
+        return "Préstamo por 7 días";
+    }
 }

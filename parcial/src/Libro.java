@@ -1,4 +1,4 @@
-public class Libro extends Publicacion{
+public class Libro extends Publicacion implements Prestamo {
     private String autor;
 
 
@@ -18,9 +18,14 @@ public class Libro extends Publicacion{
     }
 
     //polimorfismo
+    @Override
     public String mostrarDatos(){
         return "Libro: " + getTitulo()+ "- Autor: " + getAutor() + "- Año: "+ getAnioPublicacion();
     }
 
+    @Override
+    public String tipoPrestamo(){
+        return "Préstamo por 15 días";
+    }
 
 }
